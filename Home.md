@@ -7,7 +7,7 @@ This demo shows how to test a web application at different levels. The following
 
 ## Presentation of the solution
 ### Front-end
-+ Standard html page with ajax call with the javascript fetch method.
++ Standard html page with ajax call using the javascript fetch method.
 
 ### Back-end
 Article controller with the following methods:
