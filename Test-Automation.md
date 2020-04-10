@@ -25,7 +25,7 @@ http://xunitpatterns.com/~gerard/xpau2003-test-automation-manifesto-paper.pdf
 https://www.istqb.org/downloads/send/2-foundation-level-documents/281-istqb-ctfl-syllabus-2018-v3-1.html
 
 ## Test Types
-**Functional Testing**: Tests that evaluate functions that the system should perform. Functional tests should be performed at all test levels.
+**Functional Testing**: Tests that evaluate functions that the system should perform. Functional tests should be performed at all test levels.  
 **Non-functional Testing**:  Evaluates characteristics of systems and software specified in the standard ISO/IEC 25010 such as: performance, compatibility, usability, reliability, security, maintainability
 
 https://iso25000.com/index.php/en/iso-25000-standards/iso-25010
