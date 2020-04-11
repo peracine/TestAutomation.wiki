@@ -1,4 +1,3 @@
-# Concepts
 ## Test Automation Manifesto
 
 + Concise: As simple as possible and no simpler. 
