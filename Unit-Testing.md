@@ -14,9 +14,14 @@ We use a Test Double to capture the indirect output calls made to another compon
 -We can define the Test Spy as a separate class with a **Retrieval Interface** that exposes the recorded information (hard-coded, interface, inheritance, Decorator pattern...).  
 -We can collapse the Test Spy and the Testcase Class into a single object called a **Self Shunt**.
 
+### Test Mock
+We replace an object on which the SUT depends on with a test-specific object that verifies it is being used correctly by the SUT. Recommended pattern for behavioural verification.
+
+### Fake Object (Dummy)
+We replace a component that the SUT depends on with a much lighter-weight implementation. Fake Object can replace a component, database, services...
 
 
-_xUnit Test Patterns Refactoring Test Code - Addison Wesley. Chap. Test Double Patterns. _
+_xUnit Test Patterns Refactoring Test Code - Addison Wesley. Test Double Patterns_
 
 ## Behaviour Verification 
 ## State Verification
