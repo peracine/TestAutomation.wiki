@@ -17,9 +17,9 @@ Deciding what and how to test should be discussed during the Test Planning and d
 + Resources
 + Budget 
 
--Unit tests should test non-trivial code paths including happy path / edge cases and they shouldn't be tied to the implementation too closely.  
--Integration tests should test particularly boundaries involving serialization/deserialization such as: database, API, message queuing, access to external files...  
--Functional tests ensure the tested solution meets acceptance criteria. Fragile parts of the application should be included.
+-**Unit tests** should test non-trivial code paths including happy path / edge cases and they shouldn't be tied to the implementation too closely.  
+-**Integration tests** should test particularly boundaries involving serialization/deserialization such as: database, API, message queuing, access to external files...  
+-**Functional tests** ensure the solution meets the requirements. Fragile parts of the application should be included in the test suite.
 
 https://www.istqb.org/downloads/category/2-foundation-level-documents.html
 
