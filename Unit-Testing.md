@@ -43,7 +43,7 @@ We focus our assertions on the indirect outputs (outgoing interfaces) of the SUT
 + Spy test pattern. ([Add_NewArticleCheckLog_ReturnsTrue](https://github.com/peracine/TestAutomation/blob/master/test/TAIntegration/Controllers/ArticlesControllerServerlessTests.cs#L54))
 
 **With mocking frameworks** _(with MOQ)_
-+ Verify, VerifySet
++ Verify, Verify*
 + Raise (if the interface has an ```event``` property) 
 + Callback (+ Self Shunt 
 [AddArticle_CheckIfLogIsCalled_ReturnsVoid](https://github.com/peracine/TestAutomation/blob/master/test/TAUnit/Services/ArticlesServicesTests.cs#L47))
