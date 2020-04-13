@@ -1,3 +1,6 @@
+>Component testing (also known as unit or module testing) focuses on components that are separately testable.  
+>ISTQB
+
 ## Test Double Patterns
 Several kinds of Test Doubles exist.
 Test Stubs are used to verify indirect inputs.
