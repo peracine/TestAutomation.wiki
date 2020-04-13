@@ -26,7 +26,8 @@ PM> Install-Package PactNet.Windows
 3) Run the test method.
 
 ### Limitation
-Concurrency problems may occur when running all tests simultaneously against the Mock Provider Service. Running synchronously 'Consumer' test methods avoid troubles.  xUnit allows this by grouping test classes in the same collection or by configuring ```maxthreads``` in xunit.runner.json.
+Concurrency problems may occur when running all tests simultaneously against the Mock Provider Service. Running synchronously 'Consumer' test methods avoid troubles.  xUnit allows this by grouping test classes in the same ```Collection``` or by configuring ```maxthreads``` in xunit.runner.json.
+
 
 
 https://medium.com/better-practices/consumer-driven-contract-testing-using-postman-f3580dba5370
