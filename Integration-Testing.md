@@ -20,7 +20,7 @@ Testing against a physical database presents several drawbacks:
 + Erratic tests (concurrencies...)
 + Obscure tests (inconsistencies after CRUD...)
  
-EF Core comes with an in-memory ~database~ collection of tables. As it specified in the documentation ```Microsoft.EntityFrameworkCore.InMemory``` [is not a relational database](https://docs.microsoft.com/en-us/ef/core/miscellaneous/testing/in-memory#inmemory-is-not-a-relational-database). Microsoft suggests using ```Microsoft.Data.Sqlite``` instead of the default in-memory database provided by EF. Creating an in-memory database and seeding data is really easy and makes testes more reliable.    
+EF Core comes with an in-memory ~database~ collection of tables. As it specified in the documentation ```Microsoft.EntityFrameworkCore.InMemory``` [is not a relational database](https://docs.microsoft.com/en-us/ef/core/miscellaneous/testing/in-memory#inmemory-is-not-a-relational-database). Microsoft suggests using ```Microsoft.Data.Sqlite``` instead of the default in-memory database provided by EF. Creating an in-memory database and seeding data is really easy and makes tests more reliable.    
 Other in-memory and open source alternatives:  [LiteDB](https://www.litedb.org) (NoSQL), [Memstate](https://memstate.io/) (ACID).
 
 ## Server mocking
