@@ -4,4 +4,4 @@
 [**Unit Testing**](https://github.com/peracine/TestAutomation/wiki/Unit-Testing)  
 [**Integration Testing**](https://github.com/peracine/TestAutomation/wiki/Integration-Testing)  
 [**Contract Testing**](https://github.com/peracine/TestAutomation/wiki/Contract-Testing)  
-[**Functional Testing**](https://github.com/peracine/TestAutomation/wiki/Functional-Testing)  
+[**System Testing**](https://github.com/peracine/TestAutomation/wiki/System-Testing)  
