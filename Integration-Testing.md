@@ -1,3 +1,6 @@
+>Integration testing focuses on interactions between components or systems.  
+>ISTQB
+
 ## Strategies
 **Big bang**  
 All components or modules are integrated simultaneously, after wich everything is tested as a whole.
