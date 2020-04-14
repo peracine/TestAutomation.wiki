@@ -3,7 +3,7 @@ This demo shows how to test a web application at different levels. The following
 + Unit testing.
 + Integration testing.
 + Contract testing.
-+ Functional testing.
++ System testing.
 
 ## Presentation of the solution
 ### Front-end
