@@ -12,18 +12,27 @@ We replace a real object with a test-specific object that feeds the desired indi
 -Stub injecting valid indirect inputs into the SUT is called a **Responder**.  
 -Stub injecting invalid indirect inputs or exception into the SUT is called a **Saboteur**.
 
+[[images/UT_Stub.png]]
+
 ### Test Spy (Recording test stub)
 We use a Test Double to capture the indirect output calls made to another component by the SUT for later verification by the test.  
 -We can define the Test Spy as a separate class with a **Retrieval Interface** that exposes the recorded information (hard-coded, interface, inheritance, Decorator pattern...).  
 -We can collapse the Test Spy and the Testcase Class into a single object called a **Self Shunt** (Loopback).
 
-### Test Mock
-We replace an object on which the SUT depends on with a test-specific object that verifies it is being used correctly by the SUT. Recommended pattern for behavioural verification.
+### Object Fake (Dummy)
+We replace a component that the SUT depends on with a much lighter-weight implementation.  
+Fake Object can replace a component, database, services...  
 
-### Fake Object (Dummy)
-We replace a component that the SUT depends on with a much lighter-weight implementation. Fake Object can replace a component, database, services...
+[[images/UT_Fake.png]]
 
-http://xunitpatterns.com/Test%20Double%20Patterns.html
+### Object Mock
+We replace an object on which the SUT depends on with a test-specific object that verifies it is being used correctly by the SUT. Recommended pattern for behavioural verification.  
+
+[[images/UT_Mock.png]]
+
+http://xunitpatterns.com/Test%20Double%20Patterns.html  
+https://blog.pragmatists.com/test-doubles-fakes-mocks-and-stubs-1a7491dfa3da  
+
 
 ## Result Verification
 ### State Verification
