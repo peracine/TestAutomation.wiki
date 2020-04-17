@@ -9,25 +9,11 @@ This demo shows how to test a web application at different levels. The following
 ### Front-end
 + Standard html page with ajax call using the javascript fetch method.
 
-### Back-end
+### Back-end / API
 Article controller with the following methods:
 + Get(id) [GET].
 + List(q) [POST].
 + Add(article) [POST].
-
-Article services with the following methods:
-+ Uppercase(text).
-+ GetArticletAsync(id).
-+ ListArticlesAsync(text).
-+ AddArticleAsync(article).
-
-Log services with the following methods:
-+ WriteAsync(text).
-
-Article repository with the following methods:
-+ GetArticleAsync(id).
-+ ListArticlesAsync(text).
-+ AddArticleAsync(article).
 
 ## Diagram
 [[images/TestAutomation_Diagram.png]]
