@@ -5,7 +5,7 @@ Mock frameworks: MOQ, nSubstitute, FakeItEasy, JustMock, Typemock
 Other unit test tools: IntelliTest/Live Unit Testing, NCrunch
 
 ## Integration Test
-In-memory databases: SQLite, LiteDB (NoSQL), VelocityDB (NoSQL), Memstate (ACID)  
+In-memory databases: SQLite, LiteDB (NoSQL), Memstate (ACID)  
 Servers: IdentityServer, WireMock.Net, RichardSzalay.MockHttp  
 
 ## End to End
