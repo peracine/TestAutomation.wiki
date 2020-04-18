@@ -24,5 +24,5 @@ PM> Install-Package Machine.Specifications.Should
 + Using Edge WebDriver requires some updates on the OS and changes on the browser. Introducing fragilities, tests may fail on other platforms (CI/CD).
 
 ### BBD Frameworks
-A plethora of BDD/ATDD frameworks are available in .Net Core, but [SpecFlow](https://specflow.org) is the most popular. SpecFlow in combination with [xUnitAdapter](https://github.com/gasparnagy/SpecFlow.xUnitAdapter) can be used by any tester without writing any code (Gherkin).
+A plethora of BDD/ATDD frameworks are available in .Net Core, but [SpecFlow](https://specflow.org) is the most popular. SpecFlow in combination with [xUnitAdapter](https://github.com/gasparnagy/SpecFlow.xUnitAdapter) can be used by any tester without writing any code (Gherkin).  
 https://conductofcode.io/post/bdd-frameworks-for-dotnet-csharp
