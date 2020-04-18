@@ -6,7 +6,7 @@ Other unit test tools: IntelliTest/Live Unit Testing, NCrunch
 
 ## Integration Test
 In-memory databases: SQLite, LiteDB (NoSQL), Memstate (ACID)  
-Servers: IdentityServer, WireMock.Net, RichardSzalay.MockHttp  
+Servers: IdentityServer, ~WireMock.Net~  
 
 ## End to End
 WebDriver: Selenium, Katalon
