@@ -22,7 +22,7 @@ PM> Install-Package Machine.Specifications.Should
 2) WebDrivers for IE, FF and Chrome are available but Chrome (Chromium compatible) is by far the easiest.
 + Firefox can be difficult to use due to very strict certificate policies (https://www.guru99.com/ssl-certificate-error-handling-selenium.html).
 + Using Edge WebDriver requires some updates on the OS and changes on the browser. Introducing fragilities, tests may fail on other platforms (CI/CD).  
-3) Running test with UI rendering may consume resources. Use 'Headless' mode as much as possible if it's available for your TA.   
+3) Running test with UI rendering may consume resources. Use 'Headless' mode as much as possible if the webdriver provides this option. Headless mode requires less configuration in the release pipeline.
 
 ### BBD Frameworks
 A plethora of BDD/ATDD frameworks are available in .Net Core, but [SpecFlow](https://specflow.org) is the most popular. SpecFlow in combination with [xUnitAdapter](https://github.com/gasparnagy/SpecFlow.xUnitAdapter) can be used by any tester without writing any code (Gherkin).  
