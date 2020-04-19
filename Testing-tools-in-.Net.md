@@ -9,7 +9,7 @@ In-memory databases: SQLite, LiteDB (NoSQL), Memstate (ACID)
 Servers: IdentityServer, ~WireMock.Net~  
 
 ## End to End
-WebDriver: Selenium, Katalon
+WebDriver: Selenium, Appium  
 
 ## CI
 NightWatchjs, SoapUI
