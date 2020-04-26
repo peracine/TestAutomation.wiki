@@ -8,7 +8,7 @@ Some tests may require software installation on the dev machine. Container can p
 More info about [Selenium and DevOps](https://docs.microsoft.com/en-us/azure/devops/pipelines/test/continuous-test-selenium?view=azure-devops).
 
 ## What, when, where  
-The current tools allow us to execute functional and non-functional testing from development to deployment. It depends on the risks, the requirements and the culture.
+The current tools allow us to execute functional and non-functional testing from development to deployment. It depends on the risks, the requirements and the culture. The key points are:
 + Automate as much as possible.
 + Sharing responsibilities during the DevOps cycle.
 + Tight collaboration between dev, QA and PO.
