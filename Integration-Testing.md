@@ -26,6 +26,6 @@ Testing against a physical database presents several drawbacks:
 EF Core comes with an in-memory ~database~ collection of tables. As it specified in the documentation ```Microsoft.EntityFrameworkCore.InMemory``` [is not a relational database](https://docs.microsoft.com/en-us/ef/core/miscellaneous/testing/in-memory#inmemory-is-not-a-relational-database). Microsoft suggests using ```Microsoft.Data.Sqlite``` instead of the default in-memory database provided by EF. Creating an in-memory database and seeding data is really easy and makes tests more reliable.    
 
 ## Server mocking
-.Net Core 3.0 came with a new feature [WebApplicationFactory](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.testing.webapplicationfactory-1) bootstrapping an application and facilitating the configuration for integration tests.
+.Net Core 2.1 came with a new feature [WebApplicationFactory](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.testing.webapplicationfactory-1) bootstrapping an application and facilitating the configuration for integration tests.
 
 https://docs.microsoft.com/en-us/aspnet/core/test/integration-tests?view=aspnetcore-3.1
